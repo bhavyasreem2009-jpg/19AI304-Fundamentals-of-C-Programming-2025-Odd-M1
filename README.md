@@ -26,7 +26,33 @@ To build a C program that prints integer, float,character, and string literals o
 ### Step 4: 
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    printf("Integer Literal: %d\n", 10);
+    printf("Size of Integer: %zu bytes\n", sizeof(10));
+
+    printf("Float Literal: %f\n", 3.14f);
+    printf("Size of Float: %zu bytes\n", sizeof(3.14f));
+
+    printf("Character Literal: %c\n", 'A');
+    printf("Size of Character: %zu bytes\n", sizeof('A'));
+
+    printf("String Literal: %s\n", "Hello C");
+    printf("Size of String: %zu bytes\n", sizeof("Hello C"));
+
+    return 0;
+}
 # Output:
+Integer Literal: 10
+Size of Integer: 4 bytes
+Float Literal: 3.140000
+Size of Float: 4 bytes
+Character Literal: A
+Size of Character: 4 bytes
+String Literal: Hello C
+Size of String: 8 bytes
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -57,7 +83,21 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 6:  
   Stop
 # Program:
+#include <stdio.h>
+#define PI 3.14159
+
+int main()
+{
+    const int DAYS = 7;
+
+    printf("Value of PI = %f\n", PI);
+    printf("Value of DAYS = %d\n", DAYS);
+
+    return 0;
+}
 # Output:
+Value of PI = 3.141590
+Value of DAYS = 7
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -81,8 +121,28 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 5:    
    Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a = 10;
+    float b = 3.14f;
+    double c = 25.6789;
+    char d = 'A';
+
+    printf("Integer value = %d\n", a);
+    printf("Float value = %f\n", b);
+    printf("Double value = %lf\n", c);
+    printf("Character value = %c\n", d);
+
+    return 0;
+}
 # Output:
-# Result: 
+Integer value = 10
+Float value = 3.140000
+Double value = 25.678900
+Character value = A
+# Result:Thus, the program was implemented and executed successfully, and the required output was obtained. 
 
 # 19AI304-Fundamentals-of-C-Programming-2025-Odd
 # IAPR-1- Module 1 - FoC
@@ -120,53 +180,77 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main()
+{
+    int a, b;
+
+    printf("Enter two integers: ");
+    scanf("%d %d", &a, &b);
+
+    printf("\nArithmetic Operations:\n");
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+
+    if (b != 0)
+    {
+        printf("Division = %d\n", a / b);
+        printf("Remainder = %d\n", a % b);
+    }
+    else
+    {
+        printf("Division and remainder are not possible\n");
+    }
+
+    printf("\nBitwise Operations:\n");
+    printf("AND = %d\n", a & b);
+    printf("OR = %d\n", a | b);
+    printf("XOR = %d\n", a ^ b);
+    printf("Left Shift = %d\n", a << b);
+    printf("Right Shift = %d\n", a >> b);
+    printf("NOT of a = %d\n", ~a);
+    printf("NOT of b = %d\n", ~b);
+
+    return 0;
+}
 # Output:
+Enter two integers: 10 2
+
+Arithmetic Operations:
+Addition = 12
+Subtraction = 8
+Multiplication = 20
+Division = 5
+Remainder = 0
+
+Bitwise Operations:
+AND = 2
+OR = 10
+XOR = 8
+Left Shift = 40
+Right Shift = 2
+NOT of a = -11
+NOT of b = -3
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
 
-# 19AI304-Fundamentals-of-C-Programming-2025-Odd
-# IAPR-1- Module 1 - FoC
-# Ex.No:5
-  Develop a C program to check whether a given character is a vowel, consonant, digit, or special symbol using the ternary operator.
-# Date : 
-# Aim:
-  To develop and implement a C program that classifies a character as a vowel, consonant, digit, or special symbol using the ternary operator.
-# Algorithm:
-### Step 1:
-  Start
-### Step 2: 
-  Include the standard input-output library: #include<stdio.h>.
-### Step 3: 
-  Input a character ch from the user.
-### Step 4: 
-   Check if ch is a digit ('0' to '9').
-   
-   If true → Print "Digit" → Go to Step 8.
-   
-   If false → Go to Step 5.
-   
-### Step 5:    
-   Check if ch is an alphabet letter ('A' - 'Z' or 'a' – 'z').
-   
-   If true → Go to Step 6.
-   
-   If false → Go to Step 7.
-   
-### Step 6: 
-   Check if ch is a vowel (a, e, i, o, u or A, E, I, O, U).
-   
-   If true → Print "Vowel" → Go to Step 8.
-   
-   If false → Print "Consonant" → Go to Step 8.
-   
-### Step 7:   
-   Print "Special Symbol".
-### Step 8:   
-  Stop
-# Program:
-# Output:
-# Result: 
-Thus, the program was implemented and executed successfully, and the required output was obtained.
+Enter two integers: 10 2
 
+Arithmetic Operations:
+Addition = 12
+Subtraction = 8
+Multiplication = 20
+Division = 5
+Remainder = 0
 
+Bitwise Operations:
+AND = 2
+OR = 10
+XOR = 8
+Left Shift = 40
+Right Shift = 2
+NOT of a = -11
+NOT of b = -3
